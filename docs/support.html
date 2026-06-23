@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="DeepSleep destek — sık sorulan sorular ve iletişim">
+    <meta name="description" content="DeepSleep Support — FAQ and contact">
     <meta name="theme-color" content="#0B1026">
-    <title>DeepSleep — Destek</title>
+    <title>DeepSleep — Support</title>
     <style>
         :root {
             --bg-top: #0B1026;
@@ -242,95 +242,90 @@
         </div>
 
         <article class="card">
-            <h1>Destek</h1>
+            <h1>Support</h1>
             <p class="lead">
-                DeepSleep, uyku döngülerinize göre en verimli uyanma saatlerini hesaplayan
-                bir iOS uygulamasıdır. Sorularınız için aşağıdaki SSS bölümüne bakın veya
-                bize yazın.
+                DeepSleep is an iOS app that calculates the most efficient wake-up times based
+                on your sleep cycles. Check the FAQ below or contact us with your questions.
             </p>
 
-            <h2>Sık Sorulan Sorular</h2>
+            <h2>Frequently Asked Questions</h2>
             <div class="faq-list">
                 <div class="faq-item recommended">
-                    <p class="faq-q">Önerilen saatler nasıl hesaplanır?</p>
+                    <p class="faq-q">How are recommended times calculated?</p>
                     <p class="faq-a">
-                        Mevcut saat + uykuya dalış süreniz + 90 dakikalık uyku döngüleri
-                        (4., 5. ve 6. döngü) kullanılır. Hafif uyku evresinde uyanmanız
-                        için en uygun zamanlar vurgulanır.
+                        We use your current time + fall-asleep duration + 90-minute sleep cycles
+                        (4th, 5th, and 6th cycles). The best times to wake during lighter sleep
+                        stages are highlighted.
                     </p>
                 </div>
 
                 <div class="faq-item">
-                    <p class="faq-q">Alarm neden kurulmuyor?</p>
+                    <p class="faq-q">Why won't my alarm set?</p>
                     <p class="faq-a">
-                        iOS 26 veya üzeri gereklidir. Ayarlar → DeepSleep → Alarmlar
-                        bölümünden AlarmKit iznini verdiğinizden emin olun. İlk açılışta
-                        izin ekranını atladıysanız uygulamayı yeniden açıp izinleri
-                        kontrol edin.
+                        iOS 26 or later is required. Make sure AlarmKit permission is granted under
+                        Settings → DeepSleep → Alarms. If you skipped the permission screen on
+                        first launch, reopen the app and check permissions again.
                     </p>
                 </div>
 
                 <div class="faq-item">
-                    <p class="faq-q">Bildirim izni gerekli mi?</p>
+                    <p class="faq-q">Is notification permission required?</p>
                     <p class="faq-a">
-                        AlarmKit kullanılamadığında veya yedek olarak bildirim göndermek
-                        için bildirim izni istenebilir. Alarm özelliği için birincil yol
-                        AlarmKit’tir.
+                        Notification permission may be requested as a fallback when AlarmKit is
+                        unavailable or as a backup. AlarmKit is the primary path for alarms.
                     </p>
                 </div>
 
                 <div class="faq-item">
-                    <p class="faq-q">Uykuya dalış süresi nedir?</p>
+                    <p class="faq-q">What is fall-asleep duration?</p>
                     <p class="faq-a">
-                        Yatağa girdikten sonra uykuya dalana kadar geçen süredir. Çoğu
-                        kişi için 10–20 dakika uygundur; kendi deneyiminize göre
-                        ayarlayabilirsiniz.
+                        The time it takes to fall asleep after getting into bed. For most people,
+                        10–20 minutes works well; adjust based on your own experience.
                     </p>
                 </div>
 
                 <div class="faq-item">
-                    <p class="faq-q">Verilerim nerede saklanır?</p>
+                    <p class="faq-q">Where is my data stored?</p>
                     <p class="faq-a">
-                        Tercihleriniz yalnızca cihazınızda tutulur. Hesap oluşturmanız
-                        gerekmez. Detaylar için
-                        <a href="privacy_policy.html">Gizlilik Politikası</a> sayfasına bakın.
+                        Your preferences are stored only on your device. No account is required.
+                        See our <a href="privacy_policy.html">Privacy Policy</a> for details.
                     </p>
                 </div>
 
                 <div class="faq-item">
-                    <p class="faq-q">Aboneliğimi nasıl iptal ederim?</p>
+                    <p class="faq-q">How do I cancel my subscription?</p>
                     <p class="faq-a">
-                        Ayarlar → Apple ID → Abonelikler yolunu izleyin. Apple üzerinden
-                        yapılan satın almalar için iptal işlemi Apple tarafından yönetilir.
+                        Go to Settings → Apple ID → Subscriptions. Cancellations for purchases
+                        made through Apple are managed by Apple.
                     </p>
                 </div>
             </div>
 
             <div class="contact-box">
-                <h2>İletişim</h2>
-                <p style="margin-bottom: 8px;">Teknik destek ve genel sorular:</p>
+                <h2>Contact</h2>
+                <p style="margin-bottom: 8px;">Technical support and general inquiries:</p>
                 <a class="contact-email" href="mailto:support@exlinetr.com">support@exlinetr.com</a>
                 <p class="contact-note">
-                    Yanıt süresi genellikle 1–3 iş günüdür. Lütfen cihaz modelinizi,
-                    iOS sürümünüzü ve sorunun kısa açıklamasını ekleyin.
+                    We typically respond within 1–3 business days. Please include your device
+                    model, iOS version, and a brief description of the issue.
                 </p>
             </div>
 
             <div class="requirements">
-                <h3>Sistem gereksinimleri</h3>
+                <h3>System requirements</h3>
                 <ul>
-                    <li>iOS 26.0 veya üzeri (AlarmKit için)</li>
-                    <li>İnternet bağlantısı yalnızca yasal sayfalar için gerekir; temel hesaplama çevrimdışı çalışır</li>
+                    <li>iOS 26.0 or later (required for AlarmKit)</li>
+                    <li>Internet is only needed for legal pages; core calculations work offline</li>
                 </ul>
             </div>
 
             <footer class="nav-footer">
-                <nav class="nav-links" aria-label="Yasal sayfalar">
-                    <a href="terms_of_service.html">Kullanım Koşulları</a>
+                <nav class="nav-links" aria-label="Legal pages">
+                    <a href="terms_of_service.html">Terms of Service</a>
                     <span class="sep">·</span>
-                    <a href="privacy_policy.html">Gizlilik</a>
+                    <a href="privacy_policy.html">Privacy</a>
                     <span class="sep">·</span>
-                    <a href="support.html">Destek</a>
+                    <a href="support.html">Support</a>
                 </nav>
                 <p class="copyright">© exlinetr 2026</p>
             </footer>
